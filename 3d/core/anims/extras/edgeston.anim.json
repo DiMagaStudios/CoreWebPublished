@@ -1,0 +1,31 @@
+{
+ "version": 1,
+ "name": "edgeston",
+ "image": "edgeston.png",
+ "palette": "effect.palette.json",
+ "width": 68,
+ "height": 58,
+ "hotspot": {
+  "x": 0,
+  "y": 0
+ },
+ "flags": {
+  "once": false,
+  "loop": false,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 1,
+   "x": 0,
+   "y": 0,
+   "w": 68,
+   "h": 58,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

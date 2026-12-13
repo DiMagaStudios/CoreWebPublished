@@ -1,0 +1,31 @@
+{
+ "version": 1,
+ "name": "rasta",
+ "image": "rasta.png",
+ "palette": "rasta.palette.json",
+ "width": 149,
+ "height": 36,
+ "hotspot": {
+  "x": 148,
+  "y": 0
+ },
+ "flags": {
+  "once": false,
+  "loop": false,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 1,
+   "x": 0,
+   "y": 0,
+   "w": 149,
+   "h": 36,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "version": 1,
+ "name": "layer1",
+ "image": "layer1.png",
+ "palette": "newpal.palette.json",
+ "width": 320,
+ "height": 224,
+ "hotspot": {
+  "x": 0,
+  "y": 0
+ },
+ "flags": {
+  "once": false,
+  "loop": false,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 2,
+   "x": 0,
+   "y": 0,
+   "w": 320,
+   "h": 224,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

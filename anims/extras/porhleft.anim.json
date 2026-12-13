@@ -1,0 +1,119 @@
+{
+ "version": 1,
+ "name": "porhleft",
+ "image": "porhleft.png",
+ "palette": "effect.palette.json",
+ "width": 53,
+ "height": 100,
+ "hotspot": {
+  "x": 0,
+  "y": 34
+ },
+ "flags": {
+  "once": false,
+  "loop": false,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 4,
+   "x": 0,
+   "y": 0,
+   "w": 53,
+   "h": 81,
+   "sx": 97,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 0,
+   "y": 0,
+   "w": 53,
+   "h": 81,
+   "sx": 0,
+   "sy": 85,
+   "events": 1,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 0,
+   "y": 2,
+   "w": 52,
+   "h": 82,
+   "sx": 44,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 0,
+   "y": 13,
+   "w": 43,
+   "h": 84,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 0,
+   "y": 35,
+   "w": 31,
+   "h": 65,
+   "sx": 123,
+   "sy": 85,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 0,
+   "y": 30,
+   "w": 36,
+   "h": 65,
+   "sx": 0,
+   "sy": 167,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 0,
+   "y": 30,
+   "w": 36,
+   "h": 67,
+   "sx": 54,
+   "sy": 85,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 0,
+   "y": 34,
+   "w": 31,
+   "h": 66,
+   "sx": 91,
+   "sy": 85,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 0,
+   "y": 34,
+   "w": 31,
+   "h": 66,
+   "sx": 91,
+   "sy": 85,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

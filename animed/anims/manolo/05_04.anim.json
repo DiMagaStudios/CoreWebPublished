@@ -1,0 +1,170 @@
+{
+ "version": 1,
+ "name": "05_04",
+ "image": "05_04.png",
+ "palette": "enemy.palette.json",
+ "width": 62,
+ "height": 81,
+ "hotspot": {
+  "x": 32,
+  "y": 78
+ },
+ "flags": {
+  "once": false,
+  "loop": false,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 6,
+   "x": 0,
+   "y": 1,
+   "w": 61,
+   "h": 80,
+   "sx": 63,
+   "sy": 0,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 113,
+     "active": false,
+     "type": 0,
+     "x": 29,
+     "y": 3,
+     "w": 20,
+     "h": 75
+    },
+    {
+     "id": 836,
+     "active": true,
+     "type": 0,
+     "x": 24,
+     "y": 7,
+     "w": 27,
+     "h": 70
+    }
+   ]
+  },
+  {
+   "delay": 6,
+   "x": 0,
+   "y": 1,
+   "w": 62,
+   "h": 80,
+   "sx": 0,
+   "sy": 82,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 113,
+     "active": false,
+     "type": 0,
+     "x": 22,
+     "y": 2,
+     "w": 20,
+     "h": 76
+    },
+    {
+     "id": 836,
+     "active": true,
+     "type": 0,
+     "x": 24,
+     "y": 7,
+     "w": 27,
+     "h": 70
+    }
+   ]
+  },
+  {
+   "delay": 11,
+   "x": 0,
+   "y": 0,
+   "w": 62,
+   "h": 81,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 113,
+     "active": false,
+     "type": 0,
+     "x": 24,
+     "y": 1,
+     "w": 20,
+     "h": 77
+    },
+    {
+     "id": 836,
+     "active": true,
+     "type": 0,
+     "x": 24,
+     "y": 7,
+     "w": 27,
+     "h": 70
+    }
+   ]
+  },
+  {
+   "delay": 9,
+   "x": 0,
+   "y": 1,
+   "w": 62,
+   "h": 80,
+   "sx": 63,
+   "sy": 82,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 113,
+     "active": false,
+     "type": 0,
+     "x": 24,
+     "y": 1,
+     "w": 20,
+     "h": 77
+    },
+    {
+     "id": 836,
+     "active": true,
+     "type": 0,
+     "x": 24,
+     "y": 7,
+     "w": 27,
+     "h": 70
+    }
+   ]
+  },
+  {
+   "delay": 4,
+   "x": 0,
+   "y": 1,
+   "w": 61,
+   "h": 80,
+   "sx": 0,
+   "sy": 163,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 113,
+     "active": false,
+     "type": 0,
+     "x": 27,
+     "y": 2,
+     "w": 20,
+     "h": 76
+    },
+    {
+     "id": 836,
+     "active": true,
+     "type": 0,
+     "x": 24,
+     "y": 7,
+     "w": 27,
+     "h": 70
+    }
+   ]
+  }
+ ]
+}

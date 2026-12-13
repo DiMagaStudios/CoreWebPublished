@@ -1,0 +1,75 @@
+{
+ "version": 1,
+ "name": "13_15",
+ "image": "13_15.png",
+ "palette": "stinky.palette.json",
+ "width": 143,
+ "height": 213,
+ "hotspot": {
+  "x": 29,
+  "y": 209
+ },
+ "flags": {
+  "once": false,
+  "loop": false,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 10,
+   "x": 68,
+   "y": 0,
+   "w": 75,
+   "h": 37,
+   "sx": 0,
+   "sy": 179,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 10,
+   "x": 38,
+   "y": 6,
+   "w": 95,
+   "h": 68,
+   "sx": 0,
+   "sy": 110,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 10,
+   "x": 36,
+   "y": 9,
+   "w": 90,
+   "h": 109,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 10,
+   "x": 9,
+   "y": 85,
+   "w": 80,
+   "h": 102,
+   "sx": 91,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 10,
+   "x": 0,
+   "y": 155,
+   "w": 68,
+   "h": 58,
+   "sx": 96,
+   "sy": 110,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

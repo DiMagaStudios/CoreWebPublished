@@ -1,0 +1,64 @@
+{
+ "version": 1,
+ "name": "06_03",
+ "image": "06_03.png",
+ "palette": "willie.palette.json",
+ "width": 75,
+ "height": 84,
+ "hotspot": {
+  "x": 36,
+  "y": 77
+ },
+ "flags": {
+  "once": false,
+  "loop": false,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 5,
+   "x": 0,
+   "y": 3,
+   "w": 75,
+   "h": 81,
+   "sx": 69,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 5,
+   "x": 0,
+   "y": 9,
+   "w": 68,
+   "h": 75,
+   "sx": 69,
+   "sy": 85,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 5,
+   "x": 0,
+   "y": 8,
+   "w": 68,
+   "h": 76,
+   "sx": 0,
+   "sy": 85,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 5,
+   "x": 0,
+   "y": 0,
+   "w": 68,
+   "h": 84,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

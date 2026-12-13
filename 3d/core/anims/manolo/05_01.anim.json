@@ -1,0 +1,188 @@
+{
+ "version": 1,
+ "name": "05_01",
+ "image": "05_01.png",
+ "palette": "enemy.palette.json",
+ "width": 68,
+ "height": 75,
+ "hotspot": {
+  "x": 38,
+  "y": 74
+ },
+ "flags": {
+  "once": false,
+  "loop": true,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 4,
+   "x": 0,
+   "y": 0,
+   "w": 68,
+   "h": 68,
+   "sx": 0,
+   "sy": 146,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 199,
+     "active": false,
+     "type": 0,
+     "x": 38,
+     "y": 2,
+     "w": 17,
+     "h": 66
+    }
+   ]
+  },
+  {
+   "delay": 4,
+   "x": 7,
+   "y": 2,
+   "w": 54,
+   "h": 73,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 199,
+     "active": false,
+     "type": 0,
+     "x": 36,
+     "y": 4,
+     "w": 17,
+     "h": 70
+    }
+   ]
+  },
+  {
+   "delay": 4,
+   "x": 19,
+   "y": 5,
+   "w": 38,
+   "h": 70,
+   "sx": 149,
+   "sy": 74,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 199,
+     "active": false,
+     "type": 0,
+     "x": 35,
+     "y": 7,
+     "w": 17,
+     "h": 67
+    }
+   ]
+  },
+  {
+   "delay": 4,
+   "x": 9,
+   "y": 3,
+   "w": 53,
+   "h": 71,
+   "sx": 0,
+   "sy": 74,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 199,
+     "active": false,
+     "type": 0,
+     "x": 36,
+     "y": 5,
+     "w": 17,
+     "h": 65
+    }
+   ]
+  },
+  {
+   "delay": 4,
+   "x": 7,
+   "y": 0,
+   "w": 60,
+   "h": 71,
+   "sx": 54,
+   "sy": 74,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 199,
+     "active": false,
+     "type": 0,
+     "x": 36,
+     "y": 3,
+     "w": 17,
+     "h": 68
+    }
+   ]
+  },
+  {
+   "delay": 4,
+   "x": 16,
+   "y": 3,
+   "w": 45,
+   "h": 72,
+   "sx": 55,
+   "sy": 0,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 199,
+     "active": false,
+     "type": 0,
+     "x": 37,
+     "y": 6,
+     "w": 17,
+     "h": 68
+    }
+   ]
+  },
+  {
+   "delay": 4,
+   "x": 25,
+   "y": 4,
+   "w": 33,
+   "h": 71,
+   "sx": 115,
+   "sy": 74,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 199,
+     "active": false,
+     "type": 0,
+     "x": 37,
+     "y": 6,
+     "w": 17,
+     "h": 68
+    }
+   ]
+  },
+  {
+   "delay": 4,
+   "x": 8,
+   "y": 3,
+   "w": 58,
+   "h": 72,
+   "sx": 101,
+   "sy": 0,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 199,
+     "active": false,
+     "type": 0,
+     "x": 39,
+     "y": 5,
+     "w": 17,
+     "h": 69
+    }
+   ]
+  }
+ ]
+}

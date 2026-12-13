@@ -1,0 +1,31 @@
+{
+ "version": 1,
+ "name": "312_01",
+ "image": "312_01.png",
+ "palette": "312_03.palette.json",
+ "width": 126,
+ "height": 99,
+ "hotspot": {
+  "x": 60,
+  "y": 63
+ },
+ "flags": {
+  "once": false,
+  "loop": false,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 1,
+   "x": 0,
+   "y": 0,
+   "w": 126,
+   "h": 99,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

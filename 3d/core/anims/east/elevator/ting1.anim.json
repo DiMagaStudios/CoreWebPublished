@@ -1,0 +1,31 @@
+{
+ "version": 1,
+ "name": "ting1",
+ "image": "ting1.png",
+ "palette": "heis.palette.json",
+ "width": 18,
+ "height": 25,
+ "hotspot": {
+  "x": 0,
+  "y": 0
+ },
+ "flags": {
+  "once": false,
+  "loop": false,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 1,
+   "x": 0,
+   "y": 0,
+   "w": 18,
+   "h": 25,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

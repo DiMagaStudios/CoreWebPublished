@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="asset-root" content="./" />
+    <link rel="icon" href="data:," />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CORE 3D</title>
+    <script type="module" crossorigin src="./assets/game-nM6G__0Z.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-P3Pd_6ND.js">
+    <link rel="modulepreload" crossorigin href="./assets/sewer-Dmgr8BFO.js">
+    <link rel="stylesheet" crossorigin href="./assets/game-DktBYtby.css">
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+    <div id="ui">
+      <div id="hud" hidden>
+        <div class="hud-sean">
+          <div class="portrait"></div>
+          <div class="bars">
+            <div class="name">SEAN</div>
+            <div class="bar"><i id="health"></i><b id="health-ghost"></b></div>
+            <div class="lives">&times; <span id="lives">3</span></div>
+          </div>
+        </div>
+        <div class="hud-score" id="score">00000000</div>
+        <div class="hud-boss" id="boss" hidden>
+          <div class="name" id="boss-name">RASTAMAN</div>
+          <div class="bar"><i id="boss-health"></i></div>
+        </div>
+        <div class="hud-speed" id="speed" hidden>
+          <div class="gauge"><i id="speed-fill"></i></div>
+          <div class="label">SPEED</div>
+        </div>
+      </div>
+      <div id="caption"></div>
+      <div id="story"></div>
+      <div id="menu" hidden></div>
+      <div id="loading" hidden><div class="spinner"></div><span>LOADING</span></div>
+      <div id="flash"></div>
+      <div id="fade"></div>
+      <div id="gate">
+        <div class="gate-logo">CORE <b>3D</b></div>
+        <div class="gate-press">PRESS ANY KEY OR CLICK</div>
+        <a class="gate-viewer" href="./viewer/">character &amp; environment viewer</a>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,124 @@
+{
+  "id": "rastaman",
+  "name": "Rastaman",
+  "title": "Rastaman",
+  "description": "Boss of the falling elevator. Huge, fast and laughing.",
+  "file": "characters/rastaman.glb",
+  "height": 2.21,
+  "triangles": 46716,
+  "animations": [
+    {
+      "name": "guard",
+      "title": "Guard",
+      "source": "rastaman/12_01",
+      "duration": 1.0,
+      "loop": true,
+      "events": []
+    },
+    {
+      "name": "walk",
+      "title": "Walk",
+      "source": "rastaman/12_02",
+      "duration": 0.8,
+      "loop": true,
+      "events": []
+    },
+    {
+      "name": "uppercut",
+      "title": "Uppercut",
+      "source": "rastaman/12_04",
+      "duration": 0.75,
+      "loop": false,
+      "events": [],
+      "blend": 0.05
+    },
+    {
+      "name": "recover",
+      "title": "Recover",
+      "source": "rastaman/12_05",
+      "duration": 0.3,
+      "loop": false,
+      "events": []
+    },
+    {
+      "name": "jump",
+      "title": "Jump & slam",
+      "source": "rastaman/12_06",
+      "duration": 0.9,
+      "loop": false,
+      "events": [
+        {
+          "time": 0.2,
+          "name": "takeoff"
+        },
+        {
+          "time": 0.37,
+          "name": "top"
+        },
+        {
+          "time": 0.57,
+          "name": "land"
+        }
+      ],
+      "blend": 0.05
+    },
+    {
+      "name": "taunt",
+      "title": "Taunt \"come on\"",
+      "source": "rastaman/12_07",
+      "duration": 0.5,
+      "loop": true,
+      "events": []
+    },
+    {
+      "name": "hit_wall",
+      "title": "Hit the wall (dazed)",
+      "source": "rastaman/12_10",
+      "duration": 0.6,
+      "loop": true,
+      "events": []
+    },
+    {
+      "name": "hurt",
+      "title": "Hurt",
+      "source": "rastaman/12_11",
+      "duration": 0.4,
+      "loop": false,
+      "events": [],
+      "blend": 0.05
+    },
+    {
+      "name": "laugh",
+      "title": "Laugh",
+      "source": "rastaman/12_12",
+      "duration": 0.6,
+      "loop": true,
+      "events": []
+    },
+    {
+      "name": "laugh_bent",
+      "title": "Laugh (doubled up)",
+      "source": "rastaman/12_13",
+      "duration": 0.5,
+      "loop": true,
+      "events": []
+    },
+    {
+      "name": "collapse",
+      "title": "Collapse",
+      "source": "rastaman/12_14",
+      "duration": 1.0,
+      "loop": false,
+      "events": [],
+      "blend": 0.06
+    },
+    {
+      "name": "death",
+      "title": "Dead",
+      "source": "rastaman/12_15",
+      "duration": 1.5,
+      "loop": false,
+      "events": []
+    }
+  ]
+}

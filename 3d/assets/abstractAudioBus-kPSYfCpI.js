@@ -1,0 +1,1 @@
+import{tr as e}from"./sewer-Dmgr8BFO.js";var t=class extends e{constructor(e,t){super(e,t,3)}};export{t};

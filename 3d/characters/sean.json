@@ -1,0 +1,354 @@
+{
+  "id": "sean",
+  "name": "Sean",
+  "title": "Sean",
+  "description": "The Core's best assassin, on the run with his blade.",
+  "file": "characters/sean.glb",
+  "height": 1.97,
+  "triangles": 43197,
+  "animations": [
+    {
+      "name": "idle",
+      "title": "Idle",
+      "source": "sean/01_01",
+      "duration": 1.32,
+      "loop": true,
+      "events": []
+    },
+    {
+      "name": "run",
+      "title": "Run",
+      "source": "sean/01_02",
+      "duration": 0.5,
+      "loop": true,
+      "events": [
+        {
+          "time": 0.15,
+          "name": "footstep"
+        },
+        {
+          "time": 0.4,
+          "name": "footstep"
+        }
+      ]
+    },
+    {
+      "name": "skid",
+      "title": "Skid / stop",
+      "source": "sean/01_20",
+      "duration": 0.54,
+      "loop": false,
+      "events": [],
+      "blend": 0.07
+    },
+    {
+      "name": "crouch",
+      "title": "Crouch",
+      "source": "sean/01_04",
+      "duration": 0.2,
+      "loop": false,
+      "events": [],
+      "blend": 0.09
+    },
+    {
+      "name": "go_down",
+      "title": "Go down",
+      "source": "sean/01_45",
+      "duration": 0.15,
+      "loop": false,
+      "events": [],
+      "blend": 0.06
+    },
+    {
+      "name": "get_up",
+      "title": "Get up",
+      "source": "sean/01_44",
+      "duration": 0.15,
+      "loop": false,
+      "events": [],
+      "blend": 0.06
+    },
+    {
+      "name": "jump",
+      "title": "Standing jump",
+      "source": "sean/01_05",
+      "duration": 0.52,
+      "loop": false,
+      "events": [
+        {
+          "time": 0.07,
+          "name": "takeoff"
+        }
+      ],
+      "blend": 0.05
+    },
+    {
+      "name": "run_jump",
+      "title": "Running jump",
+      "source": "sean/01_06",
+      "duration": 0.43,
+      "loop": false,
+      "events": [
+        {
+          "time": 0.07,
+          "name": "takeoff"
+        }
+      ],
+      "blend": 0.06
+    },
+    {
+      "name": "airborne",
+      "title": "Airborne",
+      "source": "sean/01_09",
+      "duration": 0.6,
+      "loop": true,
+      "events": []
+    },
+    {
+      "name": "fall",
+      "title": "Falling",
+      "source": "sean/01_25",
+      "duration": 0.6,
+      "loop": true,
+      "events": []
+    },
+    {
+      "name": "land",
+      "title": "Land",
+      "source": "sean/01_46",
+      "duration": 0.3,
+      "loop": false,
+      "events": [],
+      "blend": 0.05
+    },
+    {
+      "name": "slash",
+      "title": "Slash",
+      "source": "sean/01_10",
+      "duration": 0.35,
+      "loop": false,
+      "events": [],
+      "blend": 0.03
+    },
+    {
+      "name": "air_slash",
+      "title": "Air slash",
+      "source": "sean/01_11",
+      "duration": 0.35,
+      "loop": false,
+      "events": [],
+      "blend": 0.03
+    },
+    {
+      "name": "crouch_slash",
+      "title": "Crouch slash",
+      "source": "sean/01_13",
+      "duration": 0.4,
+      "loop": false,
+      "events": [],
+      "blend": 0.03
+    },
+    {
+      "name": "run_slash",
+      "title": "Running slash",
+      "source": "sean/01_47",
+      "duration": 0.35,
+      "loop": false,
+      "events": [],
+      "blend": 0.03
+    },
+    {
+      "name": "throw",
+      "title": "Throw blade",
+      "source": "sean/01_52",
+      "duration": 0.4,
+      "loop": false,
+      "events": [
+        {
+          "time": 0.2,
+          "name": "release"
+        }
+      ],
+      "blend": 0.05
+    },
+    {
+      "name": "charge_start",
+      "title": "Charge start",
+      "source": "sean/01_53",
+      "duration": 0.25,
+      "loop": false,
+      "events": [],
+      "blend": 0.06
+    },
+    {
+      "name": "charging",
+      "title": "Charging",
+      "source": "sean/01_54",
+      "duration": 1.08,
+      "loop": true,
+      "events": []
+    },
+    {
+      "name": "charged",
+      "title": "Fully charged",
+      "source": "sean/01_58",
+      "duration": 0.53,
+      "loop": true,
+      "events": []
+    },
+    {
+      "name": "charge_turn",
+      "title": "Charge: wind back",
+      "source": "sean/01_55",
+      "duration": 0.2,
+      "loop": false,
+      "events": [],
+      "blend": 0.05
+    },
+    {
+      "name": "charge_unturn",
+      "title": "Charge: unwind",
+      "source": "sean/01_56",
+      "duration": 0.15,
+      "loop": false,
+      "events": [],
+      "blend": 0.05
+    },
+    {
+      "name": "charge_back",
+      "title": "Charge: wound back",
+      "source": "sean/01_57",
+      "duration": 0.66,
+      "loop": true,
+      "events": []
+    },
+    {
+      "name": "super_attack",
+      "title": "Super attack",
+      "source": "sean/01_51",
+      "duration": 0.6,
+      "loop": false,
+      "events": [],
+      "blend": 0.04
+    },
+    {
+      "name": "hurt",
+      "title": "Hurt (knocked back)",
+      "source": "sean/01_26",
+      "duration": 0.4,
+      "loop": true,
+      "events": [],
+      "blend": 0.04
+    },
+    {
+      "name": "hurt_alt",
+      "title": "Hurt (variant)",
+      "source": "sean/01_99",
+      "duration": 0.4,
+      "loop": true,
+      "events": [],
+      "blend": 0.04
+    },
+    {
+      "name": "death",
+      "title": "Death",
+      "source": "sean/01_21",
+      "duration": 1.2,
+      "loop": false,
+      "events": [
+        {
+          "time": 0.4,
+          "name": "hit ground"
+        }
+      ],
+      "blend": 0.04
+    },
+    {
+      "name": "death_alt",
+      "title": "Death (standing)",
+      "source": "sean/01_211",
+      "duration": 1.3,
+      "loop": false,
+      "events": [
+        {
+          "time": 0.5,
+          "name": "hit ground"
+        }
+      ],
+      "blend": 0.05
+    },
+    {
+      "name": "fall_pit",
+      "title": "Fall into the deep",
+      "source": "sean/01_36",
+      "duration": 0.9,
+      "loop": false,
+      "events": [
+        {
+          "time": 0.3,
+          "name": "scream"
+        },
+        {
+          "time": 0.5,
+          "name": "fall"
+        },
+        {
+          "time": 0.7,
+          "name": "gone"
+        }
+      ],
+      "blend": 0.06
+    },
+    {
+      "name": "intro_crouch",
+      "title": "Intro: landed",
+      "source": "intro/seanblow",
+      "duration": 1.0,
+      "loop": true,
+      "events": []
+    },
+    {
+      "name": "intro_jump",
+      "title": "Intro: jump up",
+      "source": "intro/seanjump",
+      "duration": 0.8,
+      "loop": false,
+      "events": []
+    },
+    {
+      "name": "intro_pose",
+      "title": "Intro: in the spotlight",
+      "source": "intro/part1",
+      "duration": 2.0,
+      "loop": true,
+      "events": []
+    },
+    {
+      "name": "intro_windup",
+      "title": "Intro: wind up",
+      "source": "intro/part2",
+      "duration": 0.25,
+      "loop": false,
+      "events": [],
+      "blend": 0.05
+    },
+    {
+      "name": "intro_power",
+      "title": "Intro: power",
+      "source": "intro/part3",
+      "duration": 0.5,
+      "loop": true,
+      "events": [],
+      "blend": 0.05
+    },
+    {
+      "name": "intro_swing",
+      "title": "Intro: slash",
+      "source": "intro/part4",
+      "duration": 0.4,
+      "loop": false,
+      "events": [],
+      "blend": 0.05
+    }
+  ]
+}

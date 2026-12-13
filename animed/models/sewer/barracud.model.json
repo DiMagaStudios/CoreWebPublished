@@ -1,0 +1,34 @@
+{
+ "version": 1,
+ "name": "barracud",
+ "kind": "object",
+ "bin": "barracud.model.bin",
+ "vertexCount": 348,
+ "materials": [
+  {
+   "texture": "tex_13_13_138_138_138.png",
+   "color": "#8a8a8a"
+  }
+ ],
+ "groups": [
+  {
+   "material": 0,
+   "start": 0,
+   "count": 348
+  }
+ ],
+ "bounds": {
+  "min": [
+   -0.9097442626953125,
+   -0.0095062255859375,
+   -1.5780792236328125
+  ],
+  "max": [
+   0.9259185791015625,
+   1.04449462890625,
+   1.6551666259765625
+  ]
+ },
+ "path": [],
+ "collision": []
+}

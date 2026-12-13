@@ -1,0 +1,64 @@
+{
+ "version": 1,
+ "name": "07_06",
+ "image": "07_06.png",
+ "palette": "enemy.palette.json",
+ "width": 103,
+ "height": 102,
+ "hotspot": {
+  "x": 9,
+  "y": 94
+ },
+ "flags": {
+  "once": false,
+  "loop": false,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 7,
+   "x": 0,
+   "y": 0,
+   "w": 20,
+   "h": 95,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 7,
+   "x": 6,
+   "y": 1,
+   "w": 35,
+   "h": 95,
+   "sx": 21,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 7,
+   "x": 7,
+   "y": 66,
+   "w": 95,
+   "h": 29,
+   "sx": 0,
+   "sy": 96,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 7,
+   "x": 8,
+   "y": 82,
+   "w": 95,
+   "h": 20,
+   "sx": 0,
+   "sy": 126,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "version": 1,
+ "name": "12_02",
+ "image": "12_02.png",
+ "palette": "rasta.palette.json",
+ "width": 83,
+ "height": 106,
+ "hotspot": {
+  "x": 42,
+  "y": 97
+ },
+ "flags": {
+  "once": false,
+  "loop": true,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 4,
+   "x": 0,
+   "y": 0,
+   "w": 83,
+   "h": 106,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 2184,
+     "active": false,
+     "type": 0,
+     "x": 17,
+     "y": 6,
+     "w": 41,
+     "h": 91
+    }
+   ]
+  },
+  {
+   "delay": 4,
+   "x": 0,
+   "y": 1,
+   "w": 83,
+   "h": 105,
+   "sx": 0,
+   "sy": 107,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 2184,
+     "active": false,
+     "type": 0,
+     "x": 17,
+     "y": 5,
+     "w": 41,
+     "h": 92
+    }
+   ]
+  }
+ ]
+}

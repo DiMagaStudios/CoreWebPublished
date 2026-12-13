@@ -1,0 +1,31 @@
+{
+ "version": 1,
+ "name": "302_01",
+ "image": "302_01.png",
+ "palette": "301_01.palette.json",
+ "width": 174,
+ "height": 58,
+ "hotspot": {
+  "x": 89,
+  "y": 31
+ },
+ "flags": {
+  "once": false,
+  "loop": false,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 1,
+   "x": 0,
+   "y": 0,
+   "w": 174,
+   "h": 58,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

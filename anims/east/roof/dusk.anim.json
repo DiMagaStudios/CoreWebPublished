@@ -1,0 +1,86 @@
+{
+ "version": 1,
+ "name": "dusk",
+ "image": "dusk.png",
+ "palette": "effect.palette.json",
+ "width": 15,
+ "height": 13,
+ "hotspot": {
+  "x": 6,
+  "y": 12
+ },
+ "flags": {
+  "once": false,
+  "loop": false,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 3,
+   "x": 6,
+   "y": 0,
+   "w": 7,
+   "h": 13,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 4,
+   "y": 9,
+   "w": 6,
+   "h": 4,
+   "sx": 0,
+   "sy": 20,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 3,
+   "y": 8,
+   "w": 9,
+   "h": 5,
+   "sx": 0,
+   "sy": 14,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 2,
+   "y": 7,
+   "w": 11,
+   "h": 6,
+   "sx": 8,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 2,
+   "y": 8,
+   "w": 12,
+   "h": 5,
+   "sx": 10,
+   "sy": 14,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 0,
+   "y": 12,
+   "w": 15,
+   "h": 1,
+   "sx": 7,
+   "sy": 20,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

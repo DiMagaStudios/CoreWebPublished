@@ -1,0 +1,31 @@
+{
+ "version": 1,
+ "name": "layer1",
+ "image": "layer1.png",
+ "palette": "by.palette.json",
+ "width": 320,
+ "height": 256,
+ "hotspot": {
+  "x": 0,
+  "y": 0
+ },
+ "flags": {
+  "once": false,
+  "loop": false,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 1,
+   "x": 0,
+   "y": 0,
+   "w": 320,
+   "h": 256,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

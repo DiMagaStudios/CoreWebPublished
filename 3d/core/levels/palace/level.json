@@ -1,0 +1,136 @@
+{
+ "version": 1,
+ "name": "palace",
+ "width": 800,
+ "height": 256,
+ "layers": [
+  {
+   "id": 1,
+   "images": [
+    {
+     "src": "01_29.png",
+     "x": 0,
+     "width": 320,
+     "height": 240
+    }
+   ],
+   "width": 320,
+   "height": 240,
+   "x": 0,
+   "y": 0,
+   "scrollX": 0.4,
+   "scrollY": 0,
+   "wrapX": true,
+   "priority": 255
+  },
+  {
+   "id": 3,
+   "images": [
+    {
+     "src": "01_31.png",
+     "x": 0,
+     "width": 1600,
+     "height": 256
+    }
+   ],
+   "width": 1600,
+   "height": 256,
+   "x": 0,
+   "y": 0,
+   "scrollX": 2,
+   "scrollY": 0,
+   "wrapX": true,
+   "priority": 50
+  },
+  {
+   "id": 2,
+   "images": [
+    {
+     "src": "01_30.png",
+     "x": 0,
+     "width": 800,
+     "height": 256
+    }
+   ],
+   "width": 800,
+   "height": 256,
+   "x": 0,
+   "y": 0,
+   "scrollX": 1,
+   "scrollY": 1,
+   "wrapX": false,
+   "priority": 150
+  }
+ ],
+ "slopes": [
+  {
+   "x": 0,
+   "y": 224,
+   "dx": 799,
+   "dy": 0,
+   "type": 1
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "dx": 0,
+   "dy": 263,
+   "type": 64
+  },
+  {
+   "x": 753,
+   "y": 0,
+   "dx": 0,
+   "dy": 263,
+   "type": 65
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "dx": 799,
+   "dy": 0,
+   "type": 2
+  }
+ ],
+ "boxes": [],
+ "camera": {
+  "paused": true,
+  "x": 0,
+  "y": 0,
+  "addX": 100,
+  "addY": 96,
+  "laxX": 32,
+  "laxY": 32,
+  "walls": 2
+ },
+ "spawns": [],
+ "palettes": {
+  "CLUT_SEAN": "palettes/east/sean.palette.json",
+  "CLUT_ENEMY": "palettes/east/palace/stinky.palette.json",
+  "CLUT_FLOATER": "palettes/east/palace/flo.palette.json",
+  "CLUT_EFFECT": "palettes/east/palace/effects.palette.json",
+  "CLUT_PALACE29": "palettes/east/palace/01_29.palette.json",
+  "CLUT_PALACE30": "palettes/east/palace/01_30.palette.json",
+  "CLUT_PALACE31": "palettes/east/palace/01_31.palette.json"
+ },
+ "slopeTypes": {
+  "1": "ROOFTOP",
+  "2": "STREET",
+  "3": "PLATFORM",
+  "4": "WATER",
+  "5": "DUSTY_GROUND",
+  "6": "MUDDY",
+  "64": "LEFT_WALL",
+  "65": "RIGHT_WALL",
+  "128": "CAMERA_LEFT",
+  "129": "CAMERA_RIGHT",
+  "130": "CAMERA_TOP",
+  "131": "CAMERA_BOTTOM",
+  "192": "CEILING"
+ },
+ "boxTypes": {
+  "1": "DUMMY",
+  "2": "DEATH",
+  "3": "LEVEL_DONE"
+ }
+}

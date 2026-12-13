@@ -1,0 +1,31 @@
+{
+ "version": 1,
+ "name": "mal",
+ "image": "mal.png",
+ "palette": "sean.palette.json",
+ "width": 194,
+ "height": 100,
+ "hotspot": {
+  "x": 2,
+  "y": 97
+ },
+ "flags": {
+  "once": false,
+  "loop": false,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 1,
+   "x": 0,
+   "y": 0,
+   "w": 194,
+   "h": 100,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

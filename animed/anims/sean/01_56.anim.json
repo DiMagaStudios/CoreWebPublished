@@ -1,0 +1,62 @@
+{
+ "version": 1,
+ "name": "01_56",
+ "image": "01_56.png",
+ "palette": "sean.palette.json",
+ "width": 67,
+ "height": 77,
+ "hotspot": {
+  "x": 53,
+  "y": 72
+ },
+ "flags": {
+  "once": false,
+  "loop": false,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 4,
+   "x": 3,
+   "y": 0,
+   "w": 64,
+   "h": 77,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 103,
+     "active": false,
+     "type": 0,
+     "x": 17,
+     "y": 3,
+     "w": 33,
+     "h": 74
+    }
+   ]
+  },
+  {
+   "delay": 4,
+   "x": 0,
+   "y": 0,
+   "w": 66,
+   "h": 77,
+   "sx": 0,
+   "sy": 78,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 103,
+     "active": false,
+     "type": 0,
+     "x": 17,
+     "y": 3,
+     "w": 33,
+     "h": 74
+    }
+   ]
+  }
+ ]
+}

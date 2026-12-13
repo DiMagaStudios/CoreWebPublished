@@ -1,0 +1,26 @@
+{
+ "version": 1,
+ "name": "elevator",
+ "width": 320,
+ "height": 240,
+ "layers": [],
+ "slopes": [],
+ "boxes": [],
+ "camera": {
+  "paused": true,
+  "x": 0,
+  "y": 0,
+  "addX": 0,
+  "addY": 0,
+  "laxX": 0,
+  "laxY": 0,
+  "walls": 0
+ },
+ "spawns": [],
+ "palettes": {
+  "CLUT_SEAN": "palettes/east/sean.palette.json",
+  "CLUT_ELEVATOR": "palettes/east/elevator/heisback.palette.json",
+  "CLUT_ELEV": "palettes/east/elevator/heis.palette.json",
+  "CLUT_ENEMY": "palettes/east/elevator/rasta.palette.json"
+ }
+}

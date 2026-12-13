@@ -1,0 +1,50 @@
+{
+  "id": "willy",
+  "name": "Willy",
+  "title": "Willy",
+  "description": "Big, slow and strong. Bowls tyres at you.",
+  "file": "characters/willy.glb",
+  "height": 1.881,
+  "triangles": 36162,
+  "animations": [
+    {
+      "name": "idle",
+      "title": "Idle",
+      "source": "willy/06_02",
+      "duration": 0.8,
+      "loop": true,
+      "events": []
+    },
+    {
+      "name": "throw",
+      "title": "Throw tyre",
+      "source": "willy/06_01",
+      "duration": 1.5,
+      "loop": false,
+      "events": [
+        {
+          "time": 0.92,
+          "name": "release"
+        }
+      ]
+    },
+    {
+      "name": "hurt",
+      "title": "Hurt",
+      "source": "willy/06_03",
+      "duration": 0.45,
+      "loop": false,
+      "events": [],
+      "blend": 0.05
+    },
+    {
+      "name": "die",
+      "title": "Die",
+      "source": "willy/06_05",
+      "duration": 0.9,
+      "loop": false,
+      "events": [],
+      "blend": 0.05
+    }
+  ]
+}

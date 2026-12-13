@@ -1,0 +1,141 @@
+{
+ "version": 1,
+ "name": "colledge",
+ "image": "colledge.png",
+ "palette": "effect.palette.json",
+ "width": 57,
+ "height": 150,
+ "hotspot": {
+  "x": 0,
+  "y": 0
+ },
+ "flags": {
+  "once": false,
+  "loop": false,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 4,
+   "x": 3,
+   "y": 0,
+   "w": 54,
+   "h": 85,
+   "sx": 109,
+   "sy": 101,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 3,
+   "y": 0,
+   "w": 54,
+   "h": 86,
+   "sx": 0,
+   "sy": 101,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 3,
+   "y": 2,
+   "w": 54,
+   "h": 85,
+   "sx": 164,
+   "sy": 101,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 2,
+   "y": 7,
+   "w": 54,
+   "h": 81,
+   "sx": 0,
+   "sy": 188,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 0,
+   "y": 11,
+   "w": 53,
+   "h": 81,
+   "sx": 55,
+   "sy": 188,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 0,
+   "y": 15,
+   "w": 53,
+   "h": 86,
+   "sx": 55,
+   "sy": 101,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 0,
+   "y": 23,
+   "w": 52,
+   "h": 88,
+   "sx": 194,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 1,
+   "y": 29,
+   "w": 51,
+   "h": 92,
+   "sx": 142,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 3,
+   "y": 36,
+   "w": 47,
+   "h": 96,
+   "sx": 47,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 4,
+   "y": 44,
+   "w": 46,
+   "h": 94,
+   "sx": 95,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 5,
+   "y": 50,
+   "w": 46,
+   "h": 100,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

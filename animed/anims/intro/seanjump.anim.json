@@ -1,0 +1,141 @@
+{
+ "version": 1,
+ "name": "seanjump",
+ "image": "seanjump.png",
+ "palette": "newpal.palette.json",
+ "width": 131,
+ "height": 236,
+ "hotspot": {
+  "x": 72,
+  "y": 231
+ },
+ "flags": {
+  "once": false,
+  "loop": false,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 3,
+   "x": 2,
+   "y": 139,
+   "w": 127,
+   "h": 97,
+   "sx": 123,
+   "sy": 226,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 1,
+   "y": 141,
+   "w": 129,
+   "h": 95,
+   "sx": 0,
+   "sy": 342,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 0,
+   "y": 142,
+   "w": 131,
+   "h": 94,
+   "sx": 130,
+   "sy": 342,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 0,
+   "y": 142,
+   "w": 131,
+   "h": 94,
+   "sx": 130,
+   "sy": 342,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 4,
+   "y": 121,
+   "w": 122,
+   "h": 115,
+   "sx": 0,
+   "sy": 226,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 14,
+   "y": 45,
+   "w": 100,
+   "h": 182,
+   "sx": 161,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 14,
+   "y": 0,
+   "w": 100,
+   "h": 225,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 27,
+   "y": 0,
+   "w": 59,
+   "h": 225,
+   "sx": 101,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 62,
+   "y": 218,
+   "w": 16,
+   "h": 7,
+   "sx": 262,
+   "sy": 342,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 64,
+   "y": 218,
+   "w": 11,
+   "h": 6,
+   "sx": 279,
+   "sy": 342,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 67,
+   "y": 218,
+   "w": 5,
+   "h": 5,
+   "sx": 291,
+   "sy": 342,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

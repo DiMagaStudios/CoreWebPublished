@@ -1,0 +1,143 @@
+{
+ "id": "street",
+ "file": "stages/street.glb",
+ "look": {
+  "sky": "#b8446c",
+  "clouds": {
+   "layers": [
+    "#8a2c5c",
+    "#a03462",
+    "#b43c68",
+    "#c0446c",
+    "#b84068"
+   ],
+   "edge": "#f88c94",
+   "strength": 1.0
+  },
+  "fog": "#b03e68",
+  "fogDensity": 0.0105,
+  "ambient": "#a86a8c",
+  "ground": "#3a1a2c",
+  "ambientIntensity": 0.62,
+  "moon": "#ffb8a8",
+  "moonIntensity": 1.35,
+  "moonDir": [
+   0.55,
+   -0.9,
+   -0.75
+  ],
+  "rim": "#ff5ab0",
+  "rimIntensity": 2.4,
+  "exposure": 1.2,
+  "bloom": 0.5,
+  "bloomThreshold": 0.7
+ },
+ "lights": [
+  {
+   "pos": [
+    9.875,
+    -5.575,
+    -3.35
+   ],
+   "color": "#ff7a2c",
+   "intensity": 2.1,
+   "range": 11.0,
+   "flicker": 0.35,
+   "fire": 0.56
+  },
+  {
+   "pos": [
+    82.3,
+    -5.428,
+    -3.35
+   ],
+   "color": "#ff7a2c",
+   "intensity": 2.1,
+   "range": 11.0,
+   "flicker": 0.35,
+   "fire": 0.56
+  },
+  {
+   "pos": [
+    36.95,
+    -5.973,
+    -5.55
+   ],
+   "color": "#ff7a2c",
+   "intensity": 2.1,
+   "range": 11.0,
+   "flicker": 0.35,
+   "fire": 0.56
+  },
+  {
+   "pos": [
+    53.775,
+    -5.775,
+    -5.55
+   ],
+   "color": "#ff7a2c",
+   "intensity": 2.1,
+   "range": 11.0,
+   "flicker": 0.35,
+   "fire": 0.56
+  },
+  {
+   "pos": [
+    91.5,
+    -6.04,
+    -5.55
+   ],
+   "color": "#ff7a2c",
+   "intensity": 2.1,
+   "range": 11.0,
+   "flicker": 0.35,
+   "fire": 0.56
+  },
+  {
+   "pos": [
+    60.56,
+    -5.992,
+    2.17
+   ],
+   "color": "#c8d8ff",
+   "intensity": 0.7,
+   "range": 6.0,
+   "flicker": 0.6
+  },
+  {
+   "pos": [
+    22.625,
+    -3.458,
+    -2.45
+   ],
+   "color": "#ffd890",
+   "intensity": 1.0,
+   "range": 10.0,
+   "flicker": 0.05
+  },
+  {
+   "pos": [
+    85.5,
+    -3.525,
+    -2.45
+   ],
+   "color": "#ffd890",
+   "intensity": 1.0,
+   "range": 10.0,
+   "flicker": 0.05
+  }
+ ],
+ "probe": [
+  48.4,
+  -5.6,
+  -2.0
+ ],
+ "markers": {
+  "start": [
+   1.0,
+   -6.25,
+   -0.0
+  ]
+ },
+ "triangles": 231470
+}

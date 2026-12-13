@@ -1,0 +1,42 @@
+{
+ "version": 1,
+ "name": "401_01",
+ "image": "401_01.png",
+ "palette": "401_01.palette.json",
+ "width": 320,
+ "height": 254,
+ "hotspot": {
+  "x": 0,
+  "y": 0
+ },
+ "flags": {
+  "once": false,
+  "loop": true,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 1,
+   "x": 0,
+   "y": 0,
+   "w": 320,
+   "h": 254,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 1,
+   "x": 0,
+   "y": 0,
+   "w": 320,
+   "h": 254,
+   "sx": 0,
+   "sy": 255,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

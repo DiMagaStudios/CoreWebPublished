@@ -1,0 +1,130 @@
+{
+ "version": 1,
+ "name": "press",
+ "image": "press.png",
+ "palette": "press.palette.json",
+ "width": 320,
+ "height": 15,
+ "hotspot": {
+  "x": 159,
+  "y": 7
+ },
+ "flags": {
+  "once": false,
+  "loop": false,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 3,
+   "x": 0,
+   "y": 0,
+   "w": 320,
+   "h": 15,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 17,
+   "y": 0,
+   "w": 287,
+   "h": 15,
+   "sx": 0,
+   "sy": 16,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 59,
+   "y": 0,
+   "w": 205,
+   "h": 15,
+   "sx": 0,
+   "sy": 32,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 73,
+   "y": 0,
+   "w": 176,
+   "h": 15,
+   "sx": 0,
+   "sy": 48,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 83,
+   "y": 0,
+   "w": 156,
+   "h": 15,
+   "sx": 0,
+   "sy": 64,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 87,
+   "y": 0,
+   "w": 147,
+   "h": 15,
+   "sx": 157,
+   "sy": 64,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 91,
+   "y": 0,
+   "w": 140,
+   "h": 15,
+   "sx": 0,
+   "sy": 80,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 93,
+   "y": 0,
+   "w": 136,
+   "h": 15,
+   "sx": 141,
+   "sy": 80,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 95,
+   "y": 0,
+   "w": 132,
+   "h": 15,
+   "sx": 0,
+   "sy": 96,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 97,
+   "y": 0,
+   "w": 128,
+   "h": 15,
+   "sx": 133,
+   "sy": 96,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

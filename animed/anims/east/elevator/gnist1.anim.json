@@ -1,0 +1,53 @@
+{
+ "version": 1,
+ "name": "gnist1",
+ "image": "gnist1.png",
+ "palette": "effect.palette.json",
+ "width": 20,
+ "height": 64,
+ "hotspot": {
+  "x": 10,
+  "y": 63
+ },
+ "flags": {
+  "once": true,
+  "loop": false,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 2,
+   "x": 0,
+   "y": 0,
+   "w": 20,
+   "h": 64,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 2,
+   "x": 3,
+   "y": 13,
+   "w": 16,
+   "h": 50,
+   "sx": 37,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 2,
+   "x": 3,
+   "y": 3,
+   "w": 15,
+   "h": 61,
+   "sx": 21,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

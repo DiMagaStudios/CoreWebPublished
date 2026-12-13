@@ -1,0 +1,185 @@
+{
+ "version": 1,
+ "name": "01_47",
+ "image": "01_47.png",
+ "palette": "sean.palette.json",
+ "width": 117,
+ "height": 81,
+ "hotspot": {
+  "x": 71,
+  "y": 75
+ },
+ "flags": {
+  "once": false,
+  "loop": false,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 2,
+   "x": 38,
+   "y": 5,
+   "w": 79,
+   "h": 76,
+   "sx": 61,
+   "sy": 162,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 96,
+     "active": true,
+     "type": 2,
+     "x": 76,
+     "y": 22,
+     "w": 38,
+     "h": 32
+    },
+    {
+     "id": 197,
+     "active": false,
+     "type": 0,
+     "x": 66,
+     "y": 13,
+     "w": 20,
+     "h": 66
+    }
+   ]
+  },
+  {
+   "delay": 2,
+   "x": 4,
+   "y": 2,
+   "w": 112,
+   "h": 79,
+   "sx": 63,
+   "sy": 0,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 96,
+     "active": true,
+     "type": 2,
+     "x": 95,
+     "y": 6,
+     "w": 20,
+     "h": 45
+    },
+    {
+     "id": 197,
+     "active": false,
+     "type": 0,
+     "x": 47,
+     "y": 15,
+     "w": 20,
+     "h": 61
+    }
+   ]
+  },
+  {
+   "delay": 2,
+   "x": 0,
+   "y": 2,
+   "w": 87,
+   "h": 79,
+   "sx": 0,
+   "sy": 82,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 197,
+     "active": false,
+     "type": 0,
+     "x": 42,
+     "y": 14,
+     "w": 20,
+     "h": 61
+    }
+   ]
+  },
+  {
+   "delay": 2,
+   "x": 1,
+   "y": 2,
+   "w": 86,
+   "h": 79,
+   "sx": 88,
+   "sy": 82,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 197,
+     "active": false,
+     "type": 0,
+     "x": 41,
+     "y": 14,
+     "w": 20,
+     "h": 61
+    }
+   ]
+  },
+  {
+   "delay": 2,
+   "x": 12,
+   "y": 7,
+   "w": 74,
+   "h": 74,
+   "sx": 141,
+   "sy": 162,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 197,
+     "active": false,
+     "type": 0,
+     "x": 49,
+     "y": 13,
+     "w": 20,
+     "h": 61
+    }
+   ]
+  },
+  {
+   "delay": 2,
+   "x": 34,
+   "y": 3,
+   "w": 60,
+   "h": 78,
+   "sx": 0,
+   "sy": 162,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 197,
+     "active": false,
+     "type": 0,
+     "x": 62,
+     "y": 14,
+     "w": 20,
+     "h": 61
+    }
+   ]
+  },
+  {
+   "delay": 2,
+   "x": 45,
+   "y": 0,
+   "w": 62,
+   "h": 81,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 197,
+     "active": false,
+     "type": 0,
+     "x": 65,
+     "y": 7,
+     "w": 20,
+     "h": 70
+    }
+   ]
+  }
+ ]
+}

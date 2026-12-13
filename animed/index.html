@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wyona Animation Editor — CORE web port</title>
+    <link rel="icon" href="data:," />
+    <script type="module" crossorigin src="./assets/index-BBLOEnSj.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DY57SwFq.css">
+  </head>
+  <body>
+    <header>
+      <h1>Wyona Animation Editor</h1>
+      <span class="sub">AnimEd for CORE (DiMaga Studios 1996) — web edition</span>
+      <span id="mouse" class="coord">(0,0)</span>
+    </header>
+    <main>
+      <!-- File Control -->
+      <section id="files" class="panel">
+        <h2>File Control</h2>
+        <div class="row">
+          <label class="btn" title="Load all kinds of files (.anim.json+.png, .aed+.aex+.pal, .png/.gif, .iff/.brs)">
+            Load<input id="load" type="file" multiple hidden />
+          </label>
+          <button id="save" title="Save selected file">Save</button>
+          <button id="saveAll" title="Save all files">Save All</button>
+        </div>
+        <div class="row">
+          <button id="delete" title="Close currently selected file">Delete</button>
+          <button id="deleteAll" title="Close all files">Delete All</button>
+          <button id="legacy" title="Export the original .aed/.aex/.pal">Export AED</button>
+        </div>
+        <div class="row">
+          <button id="new" title="New empty animation">New</button>
+          <input id="name" placeholder="name" title="Animation name" />
+        </div>
+        <h3>Game assets</h3>
+        <input id="libFilter" placeholder="filter, e.g. sean/" />
+        <select id="library" size="8" title="Animations in the game assets (double click to open)"></select>
+        <h3>Open files</h3>
+        <div id="fileList" class="thumbs vertical"></div>
+      </section>
+
+      <!-- Edit Control -->
+      <section id="edit" class="panel grow">
+        <div class="row toolbar">
+          <span>Zoom</span>
+          <button data-zoom="1">100%</button>
+          <button data-zoom="2">200%</button>
+          <button data-zoom="4">400%</button>
+          <button data-zoom="6">600%</button>
+          <button data-zoom="8">800%</button>
+          <label><input id="onion" type="checkbox" /> Onion skin</label>
+          <label><input id="showBoxes" type="checkbox" checked /> Boxes</label>
+          <label><input id="lockHot" type="checkbox" checked title="Keep this on unless you know what you are doing..." /> Lock HotSpot</label>
+          <label title="Background"><input id="bg" type="color" value="#3c3c46" /></label>
+        </div>
+        <div id="stage"><canvas id="canvas"></canvas></div>
+        <div class="row">
+          <button id="play" title="Play / stop (space)">▶</button>
+          <button id="prev" title="Previous frame (←)">◀</button>
+          <input id="trackbar" type="range" min="0" max="0" value="0" title="Select which frame to display" />
+          <button id="next" title="Next frame (→)">▶|</button>
+          <span id="frameNo">0/0</span>
+        </div>
+        <div id="frameStrip" class="thumbs" title="Select one or more of the thumbnails of frames (shift/ctrl click)"></div>
+        <div class="row">
+          <button id="addFrames" title="Add image files as new frames">Add frames<input id="addFramesInput" type="file" multiple accept="image/*" hidden /></button>
+          <button id="dupFrame">Duplicate</button>
+          <button id="delFrame">Delete frame</button>
+          <button id="moveLeft">Move ◀</button>
+          <button id="moveRight">Move ▶</button>
+          <button id="undo" title="Undo (ctrl+Z)">Undo</button>
+        </div>
+      </section>
+
+      <!-- Animation Control -->
+      <section id="anim" class="panel">
+        <h2>Animation Control</h2>
+        <fieldset>
+          <legend>Flags Control</legend>
+          <label><input type="checkbox" data-flag="once" /> Once</label>
+          <label><input type="checkbox" data-flag="reverse" /> Reverse</label>
+          <label><input type="checkbox" data-flag="loop" /> Loop</label>
+          <label><input type="checkbox" data-flag="pingpong" /> PingPong</label>
+        </fieldset>
+        <fieldset>
+          <legend>Frame</legend>
+          <label title="Select frame-delay in vblanks">Delay <input id="delay" type="number" min="1" max="999" /></label>
+          <div class="row small">
+            <label>X <input id="fx" type="number" /></label>
+            <label>Y <input id="fy" type="number" /></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Box</legend>
+          <div class="row small">
+            <label>W <input id="aw" type="number" min="1" /></label>
+            <label>H <input id="ah" type="number" min="1" /></label>
+          </div>
+          <div class="row small">
+            <label>Hot X <input id="hx" type="number" /></label>
+            <label>Hot Y <input id="hy" type="number" /></label>
+          </div>
+        </fieldset>
+        <fieldset id="events">
+          <legend>Events</legend>
+        </fieldset>
+        <fieldset>
+          <legend>Collision Box Control</legend>
+          <div class="row">
+            <button id="newBox" title="Create new collision box for all selected frames">New</button>
+            <button id="cutBox" title="Delete current collision box">Cut</button>
+            <select id="boxType" title="Select collision-box type"></select>
+          </div>
+          <div class="row">
+            <label title="Set Collision Box to be Active"><input type="radio" name="cls" id="active" /> Active</label>
+            <label title="Set Collision Box to be Passive"><input type="radio" name="cls" id="passive" /> Passive</label>
+          </div>
+          <select id="boxList" size="5"></select>
+        </fieldset>
+      </section>
+    </main>
+    <footer>
+      <textarea id="log" readonly title="Watch this window for messages"></textarea>
+    </footer>
+  </body>
+</html>

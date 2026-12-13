@@ -1,0 +1,31 @@
+{
+ "version": 1,
+ "name": "8font",
+ "image": "8font.png",
+ "palette": "score.palette.json",
+ "width": 8,
+ "height": 328,
+ "hotspot": {
+  "x": 0,
+  "y": 0
+ },
+ "flags": {
+  "once": false,
+  "loop": false,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 1,
+   "x": 0,
+   "y": 0,
+   "w": 8,
+   "h": 328,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "version": 1,
+ "name": "dimlogo",
+ "image": "dimlogo.png",
+ "palette": "dimlogo.palette.json",
+ "width": 122,
+ "height": 182,
+ "hotspot": {
+  "x": 61,
+  "y": 90
+ },
+ "flags": {
+  "once": false,
+  "loop": true,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 3,
+   "x": 2,
+   "y": 9,
+   "w": 111,
+   "h": 165,
+   "sx": 204,
+   "sy": 183,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 14,
+   "y": 4,
+   "w": 84,
+   "h": 175,
+   "sx": 270,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 36,
+   "y": 1,
+   "w": 43,
+   "h": 181,
+   "sx": 45,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 51,
+   "y": 0,
+   "w": 22,
+   "h": 182,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 31,
+   "y": 2,
+   "w": 67,
+   "h": 179,
+   "sx": 135,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 14,
+   "y": 6,
+   "w": 102,
+   "h": 171,
+   "sx": 0,
+   "sy": 183,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 3,
+   "y": 11,
+   "w": 119,
+   "h": 161,
+   "sx": 0,
+   "sy": 355,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 0,
+   "y": 12,
+   "w": 119,
+   "h": 160,
+   "sx": 120,
+   "sy": 355,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 7,
+   "y": 6,
+   "w": 100,
+   "h": 171,
+   "sx": 103,
+   "sy": 183,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 24,
+   "y": 2,
+   "w": 66,
+   "h": 179,
+   "sx": 203,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 49,
+   "y": 0,
+   "w": 21,
+   "h": 182,
+   "sx": 23,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 42,
+   "y": 1,
+   "w": 45,
+   "h": 181,
+   "sx": 89,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 23,
+   "y": 4,
+   "w": 86,
+   "h": 175,
+   "sx": 355,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 8,
+   "y": 9,
+   "w": 112,
+   "h": 165,
+   "sx": 316,
+   "sy": 183,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 3,
+   "x": 1,
+   "y": 14,
+   "w": 120,
+   "h": 155,
+   "sx": 240,
+   "sy": 355,
+   "events": 1,
+   "boxes": []
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "version": 1,
+ "name": "pap3",
+ "image": "pap3.png",
+ "palette": "effect.palette.json",
+ "width": 14,
+ "height": 7,
+ "hotspot": {
+  "x": 6,
+  "y": 3
+ },
+ "flags": {
+  "once": false,
+  "loop": true,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 5,
+   "x": 1,
+   "y": 0,
+   "w": 13,
+   "h": 7,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 5,
+   "x": 1,
+   "y": 1,
+   "w": 12,
+   "h": 4,
+   "sx": 13,
+   "sy": 8,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 5,
+   "x": 0,
+   "y": 1,
+   "w": 12,
+   "h": 4,
+   "sx": 0,
+   "sy": 14,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 5,
+   "x": 1,
+   "y": 2,
+   "w": 11,
+   "h": 3,
+   "sx": 0,
+   "sy": 19,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 5,
+   "x": 1,
+   "y": 2,
+   "w": 11,
+   "h": 4,
+   "sx": 13,
+   "sy": 14,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 5,
+   "x": 1,
+   "y": 1,
+   "w": 12,
+   "h": 5,
+   "sx": 0,
+   "sy": 8,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 5,
+   "x": 1,
+   "y": 1,
+   "w": 12,
+   "h": 6,
+   "sx": 14,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

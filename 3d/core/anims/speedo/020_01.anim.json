@@ -1,0 +1,31 @@
+{
+ "version": 1,
+ "name": "020_01",
+ "image": "020_01.png",
+ "palette": "020_01.palette.json",
+ "width": 168,
+ "height": 76,
+ "hotspot": {
+  "x": 0,
+  "y": 0
+ },
+ "flags": {
+  "once": false,
+  "loop": false,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 1,
+   "x": 0,
+   "y": 0,
+   "w": 168,
+   "h": 76,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

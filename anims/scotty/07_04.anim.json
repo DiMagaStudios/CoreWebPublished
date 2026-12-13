@@ -1,0 +1,125 @@
+{
+ "version": 1,
+ "name": "07_04",
+ "image": "07_04.png",
+ "palette": "enemy.palette.json",
+ "width": 82,
+ "height": 104,
+ "hotspot": {
+  "x": 40,
+  "y": 98
+ },
+ "flags": {
+  "once": false,
+  "loop": false,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 2,
+   "x": 0,
+   "y": 0,
+   "w": 82,
+   "h": 104,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 36,
+     "active": false,
+     "type": 0,
+     "x": 17,
+     "y": 8,
+     "w": 23,
+     "h": 96
+    }
+   ]
+  },
+  {
+   "delay": 6,
+   "x": 0,
+   "y": 4,
+   "w": 82,
+   "h": 100,
+   "sx": 83,
+   "sy": 0,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 36,
+     "active": false,
+     "type": 0,
+     "x": 17,
+     "y": 8,
+     "w": 23,
+     "h": 96
+    }
+   ]
+  },
+  {
+   "delay": 6,
+   "x": 0,
+   "y": 5,
+   "w": 82,
+   "h": 99,
+   "sx": 0,
+   "sy": 105,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 36,
+     "active": false,
+     "type": 0,
+     "x": 17,
+     "y": 8,
+     "w": 23,
+     "h": 96
+    }
+   ]
+  },
+  {
+   "delay": 5,
+   "x": 5,
+   "y": 6,
+   "w": 77,
+   "h": 98,
+   "sx": 83,
+   "sy": 105,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 36,
+     "active": false,
+     "type": 0,
+     "x": 17,
+     "y": 8,
+     "w": 23,
+     "h": 96
+    }
+   ]
+  },
+  {
+   "delay": 4,
+   "x": 2,
+   "y": 7,
+   "w": 80,
+   "h": 97,
+   "sx": 0,
+   "sy": 205,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 36,
+     "active": false,
+     "type": 0,
+     "x": 17,
+     "y": 8,
+     "w": 23,
+     "h": 96
+    }
+   ]
+  }
+ ]
+}

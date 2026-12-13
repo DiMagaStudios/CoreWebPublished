@@ -1,0 +1,147 @@
+{
+  "characters": [
+    {
+      "id": "sean",
+      "name": "Sean",
+      "title": "Sean",
+      "description": "The Core's best assassin, on the run with his blade.",
+      "file": "characters/sean.glb",
+      "height": 1.97,
+      "animations": [
+        "idle",
+        "run",
+        "skid",
+        "crouch",
+        "go_down",
+        "get_up",
+        "jump",
+        "run_jump",
+        "airborne",
+        "fall",
+        "land",
+        "slash",
+        "air_slash",
+        "crouch_slash",
+        "run_slash",
+        "throw",
+        "charge_start",
+        "charging",
+        "charged",
+        "charge_turn",
+        "charge_unturn",
+        "charge_back",
+        "super_attack",
+        "hurt",
+        "hurt_alt",
+        "death",
+        "death_alt",
+        "fall_pit",
+        "intro_crouch",
+        "intro_jump",
+        "intro_pose",
+        "intro_windup",
+        "intro_power",
+        "intro_swing"
+      ]
+    },
+    {
+      "id": "manolo",
+      "name": "Manolo",
+      "title": "Manolo",
+      "description": "Street punk from East City. Packs a mean uppercut.",
+      "file": "characters/manolo.glb",
+      "height": 1.935,
+      "animations": [
+        "idle",
+        "walk",
+        "uppercut",
+        "taunt",
+        "die",
+        "lying",
+        "hurt"
+      ]
+    },
+    {
+      "id": "fatsy",
+      "name": "Fatsy",
+      "title": "Fatsy",
+      "description": "Always eating. Throws his food at you.",
+      "file": "characters/fatsy.glb",
+      "height": 1.876,
+      "animations": [
+        "idle",
+        "eat",
+        "throw",
+        "die",
+        "lying",
+        "hurt"
+      ]
+    },
+    {
+      "id": "scotty",
+      "name": "Scotty",
+      "title": "Scotty",
+      "description": "Highlander with a stone club. Blocks from the front.",
+      "file": "characters/scotty.glb",
+      "height": 2.092,
+      "animations": [
+        "idle",
+        "block",
+        "swing",
+        "hurt",
+        "die"
+      ]
+    },
+    {
+      "id": "willy",
+      "name": "Willy",
+      "title": "Willy",
+      "description": "Big, slow and strong. Bowls tyres at you.",
+      "file": "characters/willy.glb",
+      "height": 1.881,
+      "animations": [
+        "idle",
+        "throw",
+        "hurt",
+        "die"
+      ]
+    },
+    {
+      "id": "rastaman",
+      "name": "Rastaman",
+      "title": "Rastaman",
+      "description": "Boss of the falling elevator. Huge, fast and laughing.",
+      "file": "characters/rastaman.glb",
+      "height": 2.21,
+      "animations": [
+        "guard",
+        "walk",
+        "uppercut",
+        "recover",
+        "jump",
+        "taunt",
+        "hit_wall",
+        "hurt",
+        "laugh",
+        "laugh_bent",
+        "collapse",
+        "death"
+      ]
+    },
+    {
+      "id": "stinky",
+      "name": "Stinky",
+      "title": "Stinky",
+      "description": "The inventor from East City. Pilot of the Sewer-Hoover.",
+      "file": "characters/stinky.glb",
+      "height": 1.619,
+      "animations": [
+        "idle",
+        "run",
+        "light_match",
+        "jump_in",
+        "in_the_dark"
+      ]
+    }
+  ]
+}

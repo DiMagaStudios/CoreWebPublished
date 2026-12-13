@@ -1,0 +1,76 @@
+{
+  "id": "fatsy",
+  "name": "Fatsy",
+  "title": "Fatsy",
+  "description": "Always eating. Throws his food at you.",
+  "file": "characters/fatsy.glb",
+  "height": 1.876,
+  "triangles": 35262,
+  "animations": [
+    {
+      "name": "idle",
+      "title": "Idle",
+      "source": "fatsy/60_02",
+      "duration": 0.7,
+      "loop": true,
+      "events": []
+    },
+    {
+      "name": "eat",
+      "title": "Eat",
+      "source": "fatsy/60_01",
+      "duration": 0.87,
+      "loop": false,
+      "events": [
+        {
+          "time": 0.47,
+          "name": "munch"
+        }
+      ]
+    },
+    {
+      "name": "throw",
+      "title": "Throw",
+      "source": "fatsy/60_03",
+      "duration": 0.8,
+      "loop": false,
+      "events": [
+        {
+          "time": 0.2,
+          "name": "wind up"
+        },
+        {
+          "time": 0.27,
+          "name": "release"
+        }
+      ],
+      "blend": 0.06
+    },
+    {
+      "name": "die",
+      "title": "Die",
+      "source": "fatsy/60_04",
+      "duration": 0.8,
+      "loop": false,
+      "events": [],
+      "blend": 0.05
+    },
+    {
+      "name": "lying",
+      "title": "Lying",
+      "source": "fatsy/60_05",
+      "duration": 1.0,
+      "loop": true,
+      "events": []
+    },
+    {
+      "name": "hurt",
+      "title": "Hurt",
+      "source": "fatsy/60_08",
+      "duration": 0.4,
+      "loop": false,
+      "events": [],
+      "blend": 0.05
+    }
+  ]
+}

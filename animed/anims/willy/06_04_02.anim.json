@@ -1,0 +1,83 @@
+{
+ "version": 1,
+ "name": "06_04_02",
+ "image": "06_04_02.png",
+ "palette": "willie.palette.json",
+ "width": 36,
+ "height": 36,
+ "hotspot": {
+  "x": 17,
+  "y": 35
+ },
+ "flags": {
+  "once": false,
+  "loop": true,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 1,
+   "x": 1,
+   "y": 0,
+   "w": 33,
+   "h": 36,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 273,
+     "active": true,
+     "type": 8,
+     "x": 8,
+     "y": 1,
+     "w": 21,
+     "h": 34
+    }
+   ]
+  },
+  {
+   "delay": 1,
+   "x": 0,
+   "y": 1,
+   "w": 36,
+   "h": 34,
+   "sx": 0,
+   "sy": 37,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 273,
+     "active": true,
+     "type": 8,
+     "x": 8,
+     "y": 1,
+     "w": 21,
+     "h": 33
+    }
+   ]
+  },
+  {
+   "delay": 1,
+   "x": 1,
+   "y": 1,
+   "w": 34,
+   "h": 34,
+   "sx": 0,
+   "sy": 72,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 273,
+     "active": true,
+     "type": 8,
+     "x": 8,
+     "y": 1,
+     "w": 21,
+     "h": 33
+    }
+   ]
+  }
+ ]
+}

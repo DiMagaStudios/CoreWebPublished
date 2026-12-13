@@ -1,0 +1,42 @@
+{
+ "version": 1,
+ "name": "part2",
+ "image": "part2.png",
+ "palette": "part2.palette.json",
+ "width": 196,
+ "height": 236,
+ "hotspot": {
+  "x": 89,
+  "y": 81
+ },
+ "flags": {
+  "once": false,
+  "loop": false,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 6,
+   "x": 17,
+   "y": 0,
+   "w": 125,
+   "h": 236,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 6,
+   "x": 0,
+   "y": 15,
+   "w": 196,
+   "h": 206,
+   "sx": 0,
+   "sy": 237,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "id": "palace",
+ "file": "stages/palace.glb",
+ "look": {
+  "sky": "#1c7468",
+  "clouds": {
+   "layers": [
+    "#1c6a68",
+    "#1f7a72",
+    "#248a7c",
+    "#2a9a84",
+    "#2c9c80"
+   ],
+   "edge": "#5cd0a8",
+   "strength": 0.9
+  },
+  "mist": {
+   "color": "#7ce8b4",
+   "density": 0.7,
+   "height": 1.5,
+   "ground": -5.6
+  },
+  "fog": "#1f7c6c",
+  "fogDensity": 0.026,
+  "ambient": "#5cb098",
+  "ground": "#12382e",
+  "ambientIntensity": 0.6,
+  "moon": "#a8ffe0",
+  "moonIntensity": 1.4,
+  "moonDir": [
+   0.4,
+   -0.9,
+   -0.6
+  ],
+  "rim": "#80ffd0",
+  "rimIntensity": 2.0,
+  "exposure": 1.2,
+  "bloom": 0.55,
+  "bloomThreshold": 0.65
+ },
+ "lights": [
+  {
+   "pos": [
+    1.85,
+    -2.6,
+    -0.5
+   ],
+   "color": "#ffe080",
+   "intensity": 2.2,
+   "range": 8.5,
+   "flicker": 0.12
+  },
+  {
+   "pos": [
+    0.5,
+    -4.0,
+    -0.9
+   ],
+   "color": "#50d8ff",
+   "intensity": 2.0,
+   "range": 7.5,
+   "flicker": 0.0
+  },
+  {
+   "pos": [
+    6.55,
+    -0.5,
+    -1.6
+   ],
+   "color": "#ffc860",
+   "intensity": 2.4,
+   "range": 10.0,
+   "flicker": 0.1
+  },
+  {
+   "pos": [
+    12.45,
+    -4.2,
+    -1.1
+   ],
+   "color": "#ffe080",
+   "intensity": 1.6,
+   "range": 7.0,
+   "flicker": 0.15
+  },
+  {
+   "pos": [
+    16.0,
+    -4.4,
+    -1.1
+   ],
+   "color": "#ffe080",
+   "intensity": 1.5,
+   "range": 7.0,
+   "flicker": 0.15
+  },
+  {
+   "pos": [
+    10.0,
+    -2.6,
+    1.2
+   ],
+   "color": "#70ffb0",
+   "intensity": 1.0,
+   "range": 14.0,
+   "flicker": 0.05
+  }
+ ],
+ "probe": [
+  10.0,
+  -4.4,
+  -2.0
+ ],
+ "markers": {
+  "start": [
+   1.5,
+   -5.25,
+   -0.0
+  ]
+ },
+ "triangles": 85441
+}

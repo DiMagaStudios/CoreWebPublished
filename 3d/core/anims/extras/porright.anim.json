@@ -1,0 +1,130 @@
+{
+ "version": 1,
+ "name": "porright",
+ "image": "porright.png",
+ "palette": "effect.palette.json",
+ "width": 96,
+ "height": 151,
+ "hotspot": {
+  "x": 3,
+  "y": 54
+ },
+ "flags": {
+  "once": false,
+  "loop": false,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 4,
+   "x": 3,
+   "y": 9,
+   "w": 85,
+   "h": 99,
+   "sx": 249,
+   "sy": 143,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 3,
+   "y": 10,
+   "w": 85,
+   "h": 98,
+   "sx": 0,
+   "sy": 282,
+   "events": 1,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 0,
+   "y": 11,
+   "w": 88,
+   "h": 97,
+   "sx": 86,
+   "sy": 282,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 2,
+   "y": 0,
+   "w": 86,
+   "h": 127,
+   "sx": 162,
+   "sy": 143,
+   "events": 1,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 10,
+   "y": 6,
+   "w": 84,
+   "h": 142,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 11,
+   "y": 9,
+   "w": 77,
+   "h": 141,
+   "sx": 85,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 13,
+   "y": 11,
+   "w": 75,
+   "h": 138,
+   "sx": 238,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 14,
+   "y": 11,
+   "w": 74,
+   "h": 140,
+   "sx": 163,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 14,
+   "y": 11,
+   "w": 82,
+   "h": 136,
+   "sx": 79,
+   "sy": 143,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 14,
+   "y": 11,
+   "w": 78,
+   "h": 138,
+   "sx": 0,
+   "sy": 143,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

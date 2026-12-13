@@ -1,0 +1,163 @@
+{
+ "version": 1,
+ "name": "60_06",
+ "image": "60_06.png",
+ "palette": "enemy.palette.json",
+ "width": 27,
+ "height": 31,
+ "hotspot": {
+  "x": 13,
+  "y": 22
+ },
+ "flags": {
+  "once": false,
+  "loop": true,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 2,
+   "x": 8,
+   "y": 8,
+   "w": 16,
+   "h": 21,
+   "sx": 0,
+   "sy": 28,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 2,
+   "x": 6,
+   "y": 12,
+   "w": 18,
+   "h": 12,
+   "sx": 18,
+   "sy": 69,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 2,
+   "x": 6,
+   "y": 5,
+   "w": 14,
+   "h": 21,
+   "sx": 17,
+   "sy": 28,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 2,
+   "x": 3,
+   "y": 3,
+   "w": 16,
+   "h": 22,
+   "sx": 26,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 2,
+   "x": 2,
+   "y": 6,
+   "w": 15,
+   "h": 25,
+   "sx": 10,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 2,
+   "x": 7,
+   "y": 4,
+   "w": 14,
+   "h": 22,
+   "sx": 43,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 2,
+   "x": 8,
+   "y": 0,
+   "w": 9,
+   "h": 27,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 2,
+   "x": 0,
+   "y": 5,
+   "w": 27,
+   "h": 18,
+   "sx": 32,
+   "sy": 28,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 2,
+   "x": 8,
+   "y": 6,
+   "w": 14,
+   "h": 18,
+   "sx": 0,
+   "sy": 50,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 2,
+   "x": 6,
+   "y": 10,
+   "w": 17,
+   "h": 13,
+   "sx": 0,
+   "sy": 69,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 2,
+   "x": 7,
+   "y": 9,
+   "w": 13,
+   "h": 16,
+   "sx": 15,
+   "sy": 50,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 2,
+   "x": 6,
+   "y": 11,
+   "w": 17,
+   "h": 14,
+   "sx": 29,
+   "sy": 50,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 2,
+   "x": 6,
+   "y": 11,
+   "w": 15,
+   "h": 14,
+   "sx": 47,
+   "sy": 50,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

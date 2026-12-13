@@ -1,0 +1,66 @@
+{
+  "id": "stinky",
+  "name": "Stinky",
+  "title": "Stinky",
+  "description": "The inventor from East City. Pilot of the Sewer-Hoover.",
+  "file": "characters/stinky.glb",
+  "height": 1.619,
+  "triangles": 25629,
+  "animations": [
+    {
+      "name": "idle",
+      "title": "Idle with lantern",
+      "source": "stinky/13_11",
+      "duration": 1.2,
+      "loop": true,
+      "events": []
+    },
+    {
+      "name": "run",
+      "title": "Run",
+      "source": "stinky/13_12",
+      "duration": 0.58,
+      "loop": true,
+      "events": [
+        {
+          "time": 0.42,
+          "name": "footstep"
+        }
+      ]
+    },
+    {
+      "name": "light_match",
+      "title": "Light a match",
+      "source": "stinky/13_14",
+      "duration": 1.67,
+      "loop": false,
+      "events": [
+        {
+          "time": 1.0,
+          "name": "strike"
+        }
+      ]
+    },
+    {
+      "name": "jump_in",
+      "title": "Jump into the floater",
+      "source": "stinky/13_15",
+      "duration": 0.83,
+      "loop": false,
+      "events": []
+    },
+    {
+      "name": "in_the_dark",
+      "title": "In the dark",
+      "source": "stinky/13_16",
+      "duration": 3.48,
+      "loop": true,
+      "events": [
+        {
+          "time": 0.1,
+          "name": "blink"
+        }
+      ]
+    }
+  ]
+}

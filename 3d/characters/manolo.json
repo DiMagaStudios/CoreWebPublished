@@ -1,0 +1,75 @@
+{
+  "id": "manolo",
+  "name": "Manolo",
+  "title": "Manolo",
+  "description": "Street punk from East City. Packs a mean uppercut.",
+  "file": "characters/manolo.glb",
+  "height": 1.935,
+  "triangles": 27072,
+  "animations": [
+    {
+      "name": "idle",
+      "title": "Idle",
+      "source": "manolo/05_02",
+      "duration": 0.66,
+      "loop": true,
+      "events": []
+    },
+    {
+      "name": "walk",
+      "title": "Walk",
+      "source": "manolo/05_01",
+      "duration": 0.53,
+      "loop": true,
+      "events": []
+    },
+    {
+      "name": "uppercut",
+      "title": "Uppercut",
+      "source": "manolo/05_03",
+      "duration": 0.68,
+      "loop": false,
+      "events": [
+        {
+          "time": 0.22,
+          "name": "scream"
+        }
+      ],
+      "blend": 0.05
+    },
+    {
+      "name": "taunt",
+      "title": "Taunt",
+      "source": "manolo/05_04",
+      "duration": 0.6,
+      "loop": false,
+      "events": []
+    },
+    {
+      "name": "die",
+      "title": "Die",
+      "source": "manolo/05_05",
+      "duration": 0.8,
+      "loop": false,
+      "events": [],
+      "blend": 0.05
+    },
+    {
+      "name": "lying",
+      "title": "Lying",
+      "source": "manolo/05_06",
+      "duration": 1.0,
+      "loop": true,
+      "events": []
+    },
+    {
+      "name": "hurt",
+      "title": "Hurt",
+      "source": "manolo/05_07",
+      "duration": 0.4,
+      "loop": false,
+      "events": [],
+      "blend": 0.05
+    }
+  ]
+}

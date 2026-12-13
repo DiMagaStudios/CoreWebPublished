@@ -1,0 +1,108 @@
+{
+ "version": 1,
+ "name": "57_02",
+ "image": "57_02.png",
+ "palette": "sean.palette.json",
+ "width": 75,
+ "height": 92,
+ "hotspot": {
+  "x": 38,
+  "y": 38
+ },
+ "flags": {
+  "once": true,
+  "loop": false,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 1,
+   "x": 28,
+   "y": 20,
+   "w": 36,
+   "h": 36,
+   "sx": 57,
+   "sy": 156,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 1,
+   "x": 48,
+   "y": 33,
+   "w": 11,
+   "h": 10,
+   "sx": 94,
+   "sy": 156,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 1,
+   "x": 7,
+   "y": 15,
+   "w": 56,
+   "h": 46,
+   "sx": 0,
+   "sy": 156,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 1,
+   "x": 22,
+   "y": 18,
+   "w": 40,
+   "h": 52,
+   "sx": 119,
+   "sy": 93,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 1,
+   "x": 17,
+   "y": 9,
+   "w": 46,
+   "h": 75,
+   "sx": 58,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 1,
+   "x": 9,
+   "y": 0,
+   "w": 57,
+   "h": 92,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 1,
+   "x": 0,
+   "y": 21,
+   "w": 70,
+   "h": 62,
+   "sx": 0,
+   "sy": 93,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 1,
+   "x": 28,
+   "y": 16,
+   "w": 47,
+   "h": 53,
+   "sx": 71,
+   "sy": 93,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

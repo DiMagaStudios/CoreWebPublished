@@ -1,0 +1,64 @@
+{
+ "version": 1,
+ "name": "part1",
+ "image": "part1.png",
+ "palette": "part2.palette.json",
+ "width": 123,
+ "height": 252,
+ "hotspot": {
+  "x": 58,
+  "y": 94
+ },
+ "flags": {
+  "once": false,
+  "loop": true,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 5,
+   "x": 0,
+   "y": 0,
+   "w": 123,
+   "h": 252,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 5,
+   "x": 3,
+   "y": 1,
+   "w": 120,
+   "h": 251,
+   "sx": 247,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 5,
+   "x": 1,
+   "y": 0,
+   "w": 122,
+   "h": 252,
+   "sx": 124,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 5,
+   "x": 2,
+   "y": 1,
+   "w": 121,
+   "h": 251,
+   "sx": 0,
+   "sy": 253,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

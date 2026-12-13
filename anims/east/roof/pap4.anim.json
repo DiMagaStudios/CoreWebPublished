@@ -1,0 +1,196 @@
+{
+ "version": 1,
+ "name": "pap4",
+ "image": "pap4.png",
+ "palette": "effect.palette.json",
+ "width": 30,
+ "height": 26,
+ "hotspot": {
+  "x": 14,
+  "y": 11
+ },
+ "flags": {
+  "once": false,
+  "loop": true,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 5,
+   "x": 13,
+   "y": 5,
+   "w": 17,
+   "h": 11,
+   "sx": 35,
+   "sy": 58,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 5,
+   "x": 10,
+   "y": 3,
+   "w": 17,
+   "h": 14,
+   "sx": 64,
+   "sy": 41,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 5,
+   "x": 8,
+   "y": 3,
+   "w": 17,
+   "h": 16,
+   "sx": 0,
+   "sy": 41,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 5,
+   "x": 7,
+   "y": 2,
+   "w": 17,
+   "h": 17,
+   "sx": 20,
+   "sy": 22,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 5,
+   "x": 6,
+   "y": 1,
+   "w": 23,
+   "h": 15,
+   "sx": 40,
+   "sy": 41,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 5,
+   "x": 9,
+   "y": 2,
+   "w": 20,
+   "h": 17,
+   "sx": 38,
+   "sy": 22,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 5,
+   "x": 7,
+   "y": 6,
+   "w": 21,
+   "h": 16,
+   "sx": 18,
+   "sy": 41,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 5,
+   "x": 6,
+   "y": 7,
+   "w": 17,
+   "h": 17,
+   "sx": 59,
+   "sy": 22,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 5,
+   "x": 0,
+   "y": 7,
+   "w": 21,
+   "h": 19,
+   "sx": 38,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 5,
+   "x": 0,
+   "y": 6,
+   "w": 22,
+   "h": 19,
+   "sx": 60,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 5,
+   "x": 1,
+   "y": 4,
+   "w": 19,
+   "h": 20,
+   "sx": 18,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 5,
+   "x": 2,
+   "y": 2,
+   "w": 17,
+   "h": 21,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 5,
+   "x": 0,
+   "y": 1,
+   "w": 19,
+   "h": 18,
+   "sx": 0,
+   "sy": 22,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 5,
+   "x": 1,
+   "y": 1,
+   "w": 25,
+   "h": 11,
+   "sx": 53,
+   "sy": 58,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 5,
+   "x": 6,
+   "y": 0,
+   "w": 20,
+   "h": 13,
+   "sx": 0,
+   "sy": 58,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 5,
+   "x": 14,
+   "y": 1,
+   "w": 13,
+   "h": 13,
+   "sx": 21,
+   "sy": 58,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "version": 1,
+ "name": "13_11",
+ "image": "13_11.png",
+ "palette": "stinky.palette.json",
+ "width": 57,
+ "height": 76,
+ "hotspot": {
+  "x": 29,
+  "y": 71
+ },
+ "flags": {
+  "once": false,
+  "loop": true,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 7,
+   "x": 0,
+   "y": 0,
+   "w": 57,
+   "h": 76,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

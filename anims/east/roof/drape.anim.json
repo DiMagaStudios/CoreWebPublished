@@ -1,0 +1,31 @@
+{
+ "version": 1,
+ "name": "drape",
+ "image": "drape.png",
+ "palette": "effect.palette.json",
+ "width": 7,
+ "height": 13,
+ "hotspot": {
+  "x": 0,
+  "y": 0
+ },
+ "flags": {
+  "once": false,
+  "loop": false,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 1,
+   "x": 0,
+   "y": 0,
+   "w": 7,
+   "h": 13,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

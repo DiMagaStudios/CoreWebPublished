@@ -1,0 +1,75 @@
+{
+ "version": 1,
+ "name": "flagg",
+ "image": "flagg.png",
+ "palette": "effect.palette.json",
+ "width": 56,
+ "height": 47,
+ "hotspot": {
+  "x": 0,
+  "y": 0
+ },
+ "flags": {
+  "once": false,
+  "loop": true,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 4,
+   "x": 0,
+   "y": 0,
+   "w": 56,
+   "h": 47,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 0,
+   "y": 0,
+   "w": 56,
+   "h": 47,
+   "sx": 57,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 0,
+   "y": 0,
+   "w": 56,
+   "h": 47,
+   "sx": 0,
+   "sy": 48,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 0,
+   "y": 0,
+   "w": 56,
+   "h": 47,
+   "sx": 57,
+   "sy": 48,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 0,
+   "y": 0,
+   "w": 56,
+   "h": 47,
+   "sx": 0,
+   "sy": 96,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

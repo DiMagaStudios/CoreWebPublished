@@ -1,0 +1,107 @@
+{
+ "version": 1,
+ "name": "12_04",
+ "image": "12_04.png",
+ "palette": "rasta.palette.json",
+ "width": 97,
+ "height": 145,
+ "hotspot": {
+  "x": 45,
+  "y": 136
+ },
+ "flags": {
+  "once": false,
+  "loop": false,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 13,
+   "x": 0,
+   "y": 68,
+   "w": 91,
+   "h": 77,
+   "sx": 0,
+   "sy": 271,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 6,
+   "x": 12,
+   "y": 5,
+   "w": 85,
+   "h": 140,
+   "sx": 77,
+   "sy": 0,
+   "events": 0,
+   "boxes": [
+    {
+     "id": 686,
+     "active": true,
+     "type": 5,
+     "x": 69,
+     "y": 6,
+     "w": 28,
+     "h": 104
+    }
+   ]
+  },
+  {
+   "delay": 5,
+   "x": 10,
+   "y": 0,
+   "w": 76,
+   "h": 145,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 5,
+   "x": 10,
+   "y": 19,
+   "w": 76,
+   "h": 126,
+   "sx": 163,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 12,
+   "y": 21,
+   "w": 74,
+   "h": 124,
+   "sx": 0,
+   "sy": 146,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 4,
+   "x": 9,
+   "y": 41,
+   "w": 77,
+   "h": 104,
+   "sx": 75,
+   "sy": 146,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 1,
+   "x": 9,
+   "y": 43,
+   "w": 77,
+   "h": 102,
+   "sx": 153,
+   "sy": 146,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}

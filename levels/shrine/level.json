@@ -1,0 +1,121 @@
+{
+ "version": 1,
+ "name": "shrine",
+ "width": 640,
+ "height": 240,
+ "layers": [
+  {
+   "id": 1,
+   "images": [
+    {
+     "src": "01_12_01.png",
+     "x": 0,
+     "width": 960,
+     "height": 240
+    }
+   ],
+   "width": 960,
+   "height": 240,
+   "x": 0,
+   "y": 0,
+   "scrollX": 1.3,
+   "scrollY": 0,
+   "wrapX": true,
+   "priority": 50
+  },
+  {
+   "id": 2,
+   "images": [
+    {
+     "src": "01_12.png",
+     "x": 0,
+     "width": 640,
+     "height": 240
+    }
+   ],
+   "width": 640,
+   "height": 240,
+   "x": 0,
+   "y": 0,
+   "scrollX": 1,
+   "scrollY": 0,
+   "wrapX": false,
+   "priority": 150
+  }
+ ],
+ "slopes": [
+  {
+   "x": 753,
+   "y": 0,
+   "dx": 0,
+   "dy": 263,
+   "type": 65
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "dx": 799,
+   "dy": 0,
+   "type": 2
+  },
+  {
+   "x": -17,
+   "y": 182,
+   "dx": 277,
+   "dy": 21,
+   "type": 1
+  },
+  {
+   "x": 260,
+   "y": 203,
+   "dx": 166,
+   "dy": 2,
+   "type": 1
+  },
+  {
+   "x": 426,
+   "y": 205,
+   "dx": 213,
+   "dy": -64,
+   "type": 1
+  }
+ ],
+ "boxes": [],
+ "camera": {
+  "paused": false,
+  "x": 0,
+  "y": 0,
+  "addX": 100,
+  "addY": 96,
+  "laxX": 32,
+  "laxY": 32,
+  "walls": 2
+ },
+ "spawns": [],
+ "palettes": {
+  "CLUT_SEAN": "palettes/east/sean.palette.json",
+  "CLUT_SHRINE01": "palettes/east/shrine/01_12.palette.json",
+  "CLUT_SHRINE02": "palettes/east/shrine/01_12_01.palette.json",
+  "CLUT_ENEMY": "palettes/east/shrine/enemy.palette.json"
+ },
+ "slopeTypes": {
+  "1": "ROOFTOP",
+  "2": "STREET",
+  "3": "PLATFORM",
+  "4": "WATER",
+  "5": "DUSTY_GROUND",
+  "6": "MUDDY",
+  "64": "LEFT_WALL",
+  "65": "RIGHT_WALL",
+  "128": "CAMERA_LEFT",
+  "129": "CAMERA_RIGHT",
+  "130": "CAMERA_TOP",
+  "131": "CAMERA_BOTTOM",
+  "192": "CEILING"
+ },
+ "boxTypes": {
+  "1": "DUMMY",
+  "2": "DEATH",
+  "3": "LEVEL_DONE"
+ }
+}

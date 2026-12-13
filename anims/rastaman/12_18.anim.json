@@ -1,0 +1,86 @@
+{
+ "version": 1,
+ "name": "12_18",
+ "image": "12_18.png",
+ "palette": "rasta.palette.json",
+ "width": 138,
+ "height": 43,
+ "hotspot": {
+  "x": 71,
+  "y": 32
+ },
+ "flags": {
+  "once": false,
+  "loop": false,
+  "pingpong": false,
+  "reverse": false
+ },
+ "frames": [
+  {
+   "delay": 6,
+   "x": 0,
+   "y": 0,
+   "w": 138,
+   "h": 43,
+   "sx": 0,
+   "sy": 0,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 6,
+   "x": 0,
+   "y": 0,
+   "w": 138,
+   "h": 43,
+   "sx": 0,
+   "sy": 44,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 6,
+   "x": 0,
+   "y": 0,
+   "w": 138,
+   "h": 43,
+   "sx": 0,
+   "sy": 88,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 6,
+   "x": 0,
+   "y": 0,
+   "w": 138,
+   "h": 43,
+   "sx": 0,
+   "sy": 132,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 6,
+   "x": 0,
+   "y": 0,
+   "w": 138,
+   "h": 43,
+   "sx": 0,
+   "sy": 176,
+   "events": 0,
+   "boxes": []
+  },
+  {
+   "delay": 6,
+   "x": 0,
+   "y": 0,
+   "w": 138,
+   "h": 43,
+   "sx": 0,
+   "sy": 220,
+   "events": 0,
+   "boxes": []
+  }
+ ]
+}
